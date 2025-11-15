@@ -1,0 +1,39 @@
+# Ignora arquivos compilados do Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Ignora pastas de build
+# Maven
+/target/
+
+# Gradle
+/build/
+.gradle
+
+# Ignora arquivos de IDE
+# Eclipse / STS (Spring Tool Suite)
+.metadata
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Ignora arquivos de log
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Ignora arquivos do sistema operacional
+.DS_Store
+Thumbs.db
